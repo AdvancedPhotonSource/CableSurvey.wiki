@@ -1,1 +1,1 @@
-Welcome to the CableSurvey wiki!
+Evaluation procedure draft document: https://cloud.cosylab.com/s/BHAKcE7jnKJXRzr
