@@ -1,1 +1,1 @@
-Evaluation procedure draft document: https://cloud.cosylab.com/s/BHAKcE7jnKJXRzr
+Survey document: https://cloud.cosylab.com/s/BHAKcE7jnKJXRzr
